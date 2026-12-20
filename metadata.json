@@ -1,0 +1,6 @@
+{
+  "name": "PageSend",
+  "description": "Upload multi-page PDFs and send or download any single page as a standalone PDF directly from your browser.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
